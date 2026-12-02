@@ -1,0 +1,22 @@
+# Copie para privado/alertas/config/cfg_ambiente.txt.
+QLIK_TENANT = tenant.example.com
+QLIK_APP_ID = 00000000-0000-0000-0000-000000000000
+QLIK_OBJ_ID = objeto-exemplo
+# Aba Rede do Portal: app e pasta (sheet) com a tabela de fornecedores do ERP,
+# como aparecem na URL do Qlik (.../app/<APP>/sheet/<PASTA>/...). Opcionais.
+# QLIK_REDE_APP_ID = 00000000-0000-0000-0000-000000000000
+# QLIK_REDE_SHEET_ID = pasta-exemplo
+DESTINATARIO_ALERTA = usuario@example.com
+PIPELINE_TIMEOUT_S = 1800
+
+# A partir desta data, situacao e intervalo de vigencia dos acordos passam a
+# ser respeitados no cruzamento; antes dela vale a tabela vigente atual.
+# Data generica: ajuste ao inicio do controle na sua instalacao.
+CORTE_VIGENCIA_ACORDOS = 2000-01-01
+# Painel de resultados: so recorte que comece ate esta data atualiza a aba
+# Painel do Portal e os arquivos de privado\alertas\painel.
+# PAINEL_INICIO = 2025-01-01
+# Expiracao da chave de API do Qlik. Serve so para avisar com antecedencia:
+# atualize ao renovar a chave.
+# Opcional: sem data configurada, nao envia aviso de expiracao.
+# CHAVE_QLIK_EXPIRA = 2030-01-01
